@@ -52,7 +52,7 @@ This tutorial outlines the implementation of Azure Virtual Machines and remote d
 
 
 - Click "Create," then select "Azure Virtual Machine."
-![image](https://github.com/user-attachments/assets/937be094-532c-43e4-aab6-793d2bfd571a)
+
 
 
 - In the creation form:
