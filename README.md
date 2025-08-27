@@ -28,7 +28,7 @@ This tutorial outlines the implementation of Azure Virtual Machines and remote d
 - Sign up for a free 30-day subscription.
 - Create a username and password for your tenant.
 - Access the portal anytime at portal.azure.com using your credentials.
-![image](https://github.com/user-attachments/assets/cb1c6cb2-9142-47a5-92f1-f3a24c26ed3d)
+![image](https://github.com/user-attachments/assets/449c428d-31fe-4165-a9ad-e748004cebfa)
 
 
 
