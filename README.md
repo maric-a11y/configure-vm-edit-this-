@@ -24,7 +24,7 @@ This tutorial outlines the implementation of Azure Virtual Machines and remote d
 1. Visit Azure
 - Go to azure.microsoft.com.
 
-2. Sign Up for a Free Account
+2. Sign Up for a Free Account (Alternatively create a pay as you go)
 - Sign up for a free 30-day subscription.
 - Create a username and password for your tenant.
 - Access the portal anytime at portal.azure.com using your credentials.
