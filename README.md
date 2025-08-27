@@ -84,11 +84,9 @@ Congratulations on creating your Virtual Machine!
 1. Access Your Virtual Machine
 - In the search bar, type "Virtual Machines" or find it under the "Azure Services" tab.
 - Click on the name of the VM you created to access the overview page.
-[
-](https://private-user-images.githubusercontent.com/183324257/372301928-219fc684-bb34-4651-8961-9461fa09ebe2.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc3NTI3OTIsIm5iZiI6MTcyNzc1MjQ5MiwicGF0aCI6Ii8xODMzMjQyNTcvMzcyMzAxOTI4LTIxOWZjNjg0LWJiMzQtNDY1MS04OTYxLTk0NjFmYTA5ZWJlMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDAxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAwMVQwMzE0NTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00ZGViN2RlYTY3YThlOTBkODk0MzhlNDVmMzc5YzQ2ZmU3Mjk2YmUwY2E0NjI4MjAzNTBmZDk3MDI0N2Y5ZmM3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.UcvE2Wl1F2NfWeh9HIk9aCIC06HurUuxjZpz8-o1uiE)![image](https://github.com/user-attachments/assets/777c74f3-9d7f-4baa-b923-110d9519d51d)
-
 - Note the Public IP Address displayed.
-![image](https://github.com/user-attachments/assets/4f01d49b-e174-47f2-a966-7d9ce2a5e70e)
+![image](https://github.com/user-attachments/assets/8f755892-3ca2-47b8-9b88-591598dc0881)
+
 
 
 
@@ -96,19 +94,12 @@ Congratulations on creating your Virtual Machine!
 
 2. For Windows Users
 - Open the Start menu and type "Remote Desktop."
-- Paste or type the public IP address into the Remote Desktop Connection window.
-![image](https://github.com/user-attachments/assets/591a6a83-79f6-411e-8ce2-3dc34ac4d329)
+- Paste or type the public IP address into the Remote Desktop Connection window where it says "computer".
 
 - Enter the username and password you created for the VM.
 - If you receive a warning about security, click Yes to proceed.
 - Your Virtual Machine should load; enter your username and password when prompted.
-
-
-![image](https://github.com/user-attachments/assets/e3bc2421-98df-4395-836d-8582788db287)
-
 - Connecting to Your VM
-
-
 ![image](https://github.com/user-attachments/assets/4860d276-db2c-4de3-a870-1e1ea34048b4)
 
 
