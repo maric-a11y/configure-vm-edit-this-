@@ -41,7 +41,7 @@ This tutorial outlines the implementation of Azure Virtual Machines and remote d
 - Enter a name for your resource group.
 - Under "Resource Details," choose your desired region.
 - Click "Review + Create." After validation, click "Create" to set up the resource group.
-![image](https://github.com/user-attachments/assets/44c9f750-83e1-48e6-8442-4422aad740c0)
+![image](https://github.com/user-attachments/assets/ebde1634-59ab-494a-8f84-834dba10ebc1)
 
 
 
