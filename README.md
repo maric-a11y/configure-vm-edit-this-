@@ -48,26 +48,31 @@ This tutorial outlines the implementation of Azure Virtual Machines and remote d
 
 4. Create a Virtual Machine
 - In the search bar, type "Virtual Machines."
-![image](https://github.com/user-attachments/assets/219fc684-bb34-4651-8961-9461fa09ebe2)
+![image](https://github.com/user-attachments/assets/5b606eff-b13b-4f37-9bf8-520eb444626e)
+
 
 - Click "Create," then select "Azure Virtual Machine."
-![image](https://github.com/user-attachments/assets/6cbd1ff1-6262-4679-bced-63fb8c970814)
+![image](https://github.com/user-attachments/assets/937be094-532c-43e4-aab6-793d2bfd571a)
+
 
 - In the creation form:
 - Select your Azure Subscription and the Resource Group you just created.
 - Name your Virtual Machine.
 - Choose the same region as your resource group.
-![image](https://github.com/user-attachments/assets/c1bbfc54-ca45-499f-b7ef-07c3a51ef923)
+![image](https://github.com/user-attachments/assets/f19491a0-21ba-4282-92c4-d593c2e6e8f8)
+
 
 - Select your desired Operating System under "Image."(windows 10 pro)
+- (At this point, I switch to my other virtual machine and resource group thats already created, as the image is unable to populate here)
 - Pick the desired Size for your virtual CPU.(Standard D2s_v3 - 2 vcpus, 8 GiB memory)
-![image](https://github.com/user-attachments/assets/5e2df3f8-aa05-4a8c-a2f5-f9b237ead954)
+![image](https://github.com/user-attachments/assets/99d16b68-5ec2-4a33-b28b-325fafed8320)
 
 
 - Create a username and password for the Administrator account.
 - Check the licensing box.
 Click "Review + Create." After validation, click "Create." This may take a few minutes.
-![image](https://github.com/user-attachments/assets/ab17b907-aada-4d4a-a698-1c53ad765778)
+![image](https://github.com/user-attachments/assets/ea61ad52-1e82-40d4-8164-adc5f26eff43)
+
 
 
 Congratulations on creating your Virtual Machine!
