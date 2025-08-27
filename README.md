@@ -106,7 +106,8 @@ Congratulations on creating your Virtual Machine!
 
 3. For Mac Users
 - Download "windows app" from the App Store (it's free).
-![image](https://github.com/user-attachments/assets/5225a579-c0df-471d-a912-30c2bce1459b)
+![image](https://github.com/user-attachments/assets/a32896d2-e4bc-4982-944e-129bc2072fb3)
+
 
 
 - Open the app and click the + sign to Add PC.
@@ -114,13 +115,15 @@ Congratulations on creating your Virtual Machine!
 
 
 - Enter the public IP address under "PC Name."
-![image](https://github.com/user-attachments/assets/b9c7114d-9459-4ba6-abe1-da0ec58dc4ae)
+![image](https://github.com/user-attachments/assets/1a590e46-5b68-4deb-bc01-5dbef5247a95)
+
 
 
 
 - Under "Saved PC," enter the VM's username and password.
 - Click continue.
-![image](https://github.com/user-attachments/assets/2a52a822-9186-450c-adb5-cb7fe9ae0578)
+![image](https://github.com/user-attachments/assets/c2915a76-ac12-4264-b496-b6aa5d86b2ab)
+
 
 4. Connecting to Your VM
 ![image](https://github.com/user-attachments/assets/6773ccfd-31b0-40eb-bd90-161b7e6e8820)
@@ -130,12 +133,14 @@ Congratulations on creating your Virtual Machine!
 
 1. To delete your VM and associated resources:
 - Go back to the Azure portal.
-![image](https://github.com/user-attachments/assets/c72b1037-3cbe-4e31-822a-fe81319e2124)
+![image](https://github.com/user-attachments/assets/ac3ccf7a-f00e-4d23-9fa1-280e0c5aada5)
+
 
 - Navigate to your Resource Group.
 - Delete the resource group and any related folders (e.g., NetworkWatcherRG).
 (RG-network-activitie)
-![image](https://github.com/user-attachments/assets/ff63b762-f0b5-46d9-955e-1d537c2d9119)
+![image](https://github.com/user-attachments/assets/9bc48f9c-f3d7-470d-81b6-100c13dd582b)
+
 
 
 And that's it! You've successfully created, accessed, and deleted a Virtual Machine on Azure.
